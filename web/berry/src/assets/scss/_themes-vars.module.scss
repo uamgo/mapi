@@ -1,0 +1,132 @@
+// paper & background
+$paper: #0c1019;
+
+// primary — madeAPI cyan spectrum
+$primaryLight: rgba(0, 229, 255, 0.12);
+$primaryMain: #00e5ff;
+$primaryDark: #00b8cc;
+$primary200: rgba(0, 229, 255, 0.3);
+$primary800: #008799;
+
+// secondary — madeAPI purple
+$secondaryLight: rgba(124, 77, 255, 0.12);
+$secondaryMain: #7c4dff;
+$secondaryDark: #5e35d9;
+$secondary200: rgba(124, 77, 255, 0.3);
+$secondary800: #4527a0;
+
+// success Colors
+$successLight: rgba(0, 255, 163, 0.15);
+$success200: rgba(0, 255, 163, 0.3);
+$successMain: #00ffa3;
+$successDark: #00cc82;
+
+// error
+$errorLight: #ef9a9a;
+$errorMain: #f44336;
+$errorDark: #c62828;
+
+// orange
+$orangeLight: #fbe9e7;
+$orangeMain: #ffab91;
+$orangeDark: #d84315;
+
+// warning
+$warningLight: #fff8e1;
+$warningMain: #ffe57f;
+$warningDark: #ffc107;
+
+// grey
+$grey50: #121826;
+$grey100: #1a2235;
+$grey200: #252d42;
+$grey300: #3a4258;
+$grey500: #8b95a8;
+$grey600: #a8b0c0;
+$grey700: #c8ced9;
+$grey900: #e8ecf4;
+
+$tableBackground: #0c1019;
+$tableBorderBottom: rgba(255, 255, 255, 0.06);
+
+// ==============================|| DARK THEME VARIANTS ||============================== //
+
+$darkBackground: #06080f;
+$darkPaper: #0c1019;
+$darkDivider: rgba(255, 255, 255, 0.08);
+$darkSelectedBack: rgba(0, 229, 255, 0.12);
+
+$darkLevel1: #121826;
+$darkLevel2: #0c1019;
+
+$darkPrimaryLight: rgba(0, 229, 255, 0.12);
+$darkPrimaryMain: #00e5ff;
+$darkPrimaryDark: #00b8cc;
+$darkPrimary200: rgba(0, 229, 255, 0.3);
+$darkPrimary800: #008799;
+
+$darkSecondaryLight: rgba(124, 77, 255, 0.12);
+$darkSecondaryMain: #7c4dff;
+$darkSecondaryDark: #5e35d9;
+$darkSecondary200: rgba(124, 77, 255, 0.3);
+$darkSecondary800: #4527a0;
+
+$darkTextTitle: #e8ecf4;
+$darkTextPrimary: #c8ced9;
+$darkTextSecondary: #8b95a8;
+
+:export {
+  paper: $paper;
+  primaryLight: $primaryLight;
+  primary200: $primary200;
+  primaryMain: $primaryMain;
+  primaryDark: $primaryDark;
+  primary800: $primary800;
+  secondaryLight: $secondaryLight;
+  secondary200: $secondary200;
+  secondaryMain: $secondaryMain;
+  secondaryDark: $secondaryDark;
+  secondary800: $secondary800;
+  successLight: $successLight;
+  success200: $success200;
+  successMain: $successMain;
+  successDark: $successDark;
+  errorLight: $errorLight;
+  errorMain: $errorMain;
+  errorDark: $errorDark;
+  orangeLight: $orangeLight;
+  orangeMain: $orangeMain;
+  orangeDark: $orangeDark;
+  warningLight: $warningLight;
+  warningMain: $warningMain;
+  warningDark: $warningDark;
+  grey50: $grey50;
+  grey100: $grey100;
+  grey200: $grey200;
+  grey300: $grey300;
+  grey500: $grey500;
+  grey600: $grey600;
+  grey700: $grey700;
+  grey900: $grey900;
+  darkPaper: $darkPaper;
+  darkBackground: $darkBackground;
+  darkLevel1: $darkLevel1;
+  darkLevel2: $darkLevel2;
+  darkTextTitle: $darkTextTitle;
+  darkTextPrimary: $darkTextPrimary;
+  darkTextSecondary: $darkTextSecondary;
+  darkPrimaryLight: $darkPrimaryLight;
+  darkPrimaryMain: $darkPrimaryMain;
+  darkPrimaryDark: $darkPrimaryDark;
+  darkPrimary200: $darkPrimary200;
+  darkPrimary800: $darkPrimary800;
+  darkSecondaryLight: $darkSecondaryLight;
+  darkSecondaryMain: $darkSecondaryMain;
+  darkSecondaryDark: $darkSecondaryDark;
+  darkSecondary200: $darkSecondary200;
+  darkSecondary800: $darkSecondary800;
+  darkDivider: $darkDivider;
+  darkSelectedBack: $darkSelectedBack;
+  tableBackground: $tableBackground;
+  tableBorderBottom: $tableBorderBottom;
+}

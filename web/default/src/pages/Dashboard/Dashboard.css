@@ -1,0 +1,121 @@
+.dashboard-container {
+  padding: 0;
+  background: transparent;
+  margin-top: 0;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, rgba(0, 229, 255, 0.15) 0%, rgba(124, 77, 255, 0.15) 100%) !important;
+  border: 1px solid rgba(0, 229, 255, 0.2) !important;
+  color: var(--made-text, #e8ecf4) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s !important;
+  margin-bottom: 1rem !important;
+  backdrop-filter: blur(20px);
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0, 229, 255, 0.12) !important;
+}
+
+.stat-card .statistic {
+  color: var(--made-text, #e8ecf4) !important;
+}
+
+.stat-card .statistic .value {
+  background: linear-gradient(135deg, #00e5ff, #7c4dff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.charts-grid {
+  margin-bottom: 1rem !important;
+}
+
+.charts-grid .column {
+  padding: 0.5rem !important;
+}
+
+.chart-card {
+  height: 100%;
+  background: rgba(14, 18, 30, 0.72) !important;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 16px !important;
+  padding: 8px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+}
+
+.chart-container {
+  margin-top: 2px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+}
+
+.ui.card > .content > .header {
+  color: var(--made-text, #e8ecf4);
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  gap: 12px;
+}
+
+.stat-value {
+  color: #00e5ff;
+  font-weight: 700;
+  font-size: 1.05em;
+  background: rgba(0, 229, 255, 0.1);
+  padding: 4px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-left: 16px;
+  border: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .chart-container {
+    padding: 12px;
+  }
+
+  .charts-grid .column {
+    padding: 0.25rem !important;
+  }
+}
+
+.settings-tab {
+  margin-top: 1rem !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.settings-tab .item {
+  color: #8b95a8 !important;
+  font-weight: 500 !important;
+  padding: 0.8rem 1.2rem !important;
+}
+
+.settings-tab .active.item {
+  color: #00e5ff !important;
+  font-weight: 600 !important;
+  border-color: #00e5ff !important;
+}
+
+.ui.tab.segment {
+  border: none !important;
+  box-shadow: none !important;
+  padding: 1rem 0 !important;
+  background: transparent !important;
+}
